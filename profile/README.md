@@ -1,7 +1,5 @@
 ![Adoteca](banner.png)
 
-**Milhares de pets. Nenhum à venda.**
-
 ### O que é
 
 Todo dia ONGs e protetores anunciam pets para adoção nas próprias redes. O anúncio some no feed em poucas horas, e quem procura um cachorro ou um gato acaba garimpando conta por conta, cidade por cidade.
